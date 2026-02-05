@@ -1,0 +1,32 @@
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backend (Spring Boot)
+bugtracker/target/
+bugtracker/.classpath
+bugtracker/.project
+bugtracker/.settings/
+bugtracker/*.log
+
+# Frontend (React/Vite)
+bugtracker-ui/node_modules/
+bugtracker-ui/dist/
+bugtracker-ui/.env.local
+bugtracker-ui/.env.*.local
+
+# Build outputs
+*.jar
+*.class
+*.pyc
+
+# Environment files
+.env
+.env.local
